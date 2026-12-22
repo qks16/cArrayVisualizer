@@ -10,7 +10,6 @@ A small demo project that visualizes a dynamic array in C (terminal) and in a GT
 | `sumArray.h` | Header-only helper `sumArray()` that returns the sum of a `uint32_t` array. |
 | `addElement.h` | Header-only helper `addElement()` that appends a value to a heap-allocated array using `realloc`. |
 | `gui.py` | GTK 4 GUI version of the visualizer with an entry field to add 32-bit unsigned integers. |
-| `hello.c` | Minimal placeholder program that prints the project name. |
 | `Makefile` | Build/run/clean targets for the C program and GUI. |
 
 ## Requirements
